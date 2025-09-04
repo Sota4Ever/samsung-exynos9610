@@ -1,0 +1,41 @@
+##########
+# Basic device information
+
+deviceinfo_name="Samsung Galaxy A50"
+deviceinfo_manufacturer="Samsung"
+deviceinfo_codename="a50"
+deviceinfo_arch="aarch64"
+deviceinfo_halium_version="11"
+deviceinfo_ubuntu_touch_release="focal"
+
+##########
+# Kernel
+
+deviceinfo_kernel_source="https://github.com/Sota4Ever/linux-android-samsung-exynos9610"
+deviceinfo_kernel_source_branch="halium-11"
+deviceinfo_kernel_defconfig="exynos9610-a50_defconfig halium.config custom.config"
+deviceinfo_kernel_clang_compile="true"
+deviceinfo_kernel_clang_branch="android12L-gsi"
+deviceinfo_kernel_clang_revision="r416183b"
+deviceinfo_kernel_image_name="Image"
+deviceinfo_kernel_use_lld="true"
+
+##########
+# Boot image
+
+deviceinfo_bootimg_header_version="1"
+deviceinfo_bootimg_os_version="11.0.0"
+deviceinfo_bootimg_os_patch_level="2023-01"
+deviceinfo_bootimg_qcdt="false"
+deviceinfo_bootimg_partition_size="57671680"
+deviceinfo_bootimg_board="SRPRL28A009KU"
+deviceinfo_kernel_use_dtc_ext="true"
+deviceinfo_flash_pagesize="2048"
+deviceinfo_flash_offset_base="0x00000000"
+deviceinfo_flash_offset_kernel="0x10008000"
+deviceinfo_flash_offset_ramdisk="0x00000000"
+deviceinfo_flash_offset_second="0x00000000"
+deviceinfo_flash_offset_tags="0x10000100"
+deviceinfo_rootfs_image_sector_size="4096"
+
+deviceinfo_ramdisk_compression="lz4"
